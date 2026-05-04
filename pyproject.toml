@@ -1,0 +1,24 @@
+[project]
+name = "bayesian-bms"
+version = "0.1.0"
+description = "Bayesian Battery Management System — SOH forecasting on the NASA Li-ion dataset with Bayesian LSTM, Bayesian N-HiTS (MC-Dropout), and Kalman-filter baselines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "plotly>=5.20",
+    "torch>=2.2",
+    "optuna>=3.5",
+    "jupyter>=1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

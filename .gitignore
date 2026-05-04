@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset (download separately — see README)
+cleaned_dataset/
+
+# Project artefacts
+checkpoints/
+results/
+
+# IDE / editor
+.vscode/
+.idea/
+.DS_Store
